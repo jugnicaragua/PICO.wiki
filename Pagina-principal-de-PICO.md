@@ -7,5 +7,5 @@ Ser Didáctico para los que pretenden aprender Java utilizando las mejores prác
 Ser una solución para MicroEmpresas que necesitan llevar contabilidad.
 Ser un reductor de la cantidad de proyectos de graduación en centros técnicos y universidades enfocados en Contabilidad.
 
-#Pantalla Principal
+# Pantalla Principal
 
